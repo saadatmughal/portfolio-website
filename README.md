@@ -2,8 +2,6 @@
 
 This is a small static portfolio website for Saadat Ali showcasing education, skills, projects, certifications and contact information.
 
-The site is built with simple HTML/CSS/JavaScript and a modern design (custom stylesheet). It uses the Tailwind CDN for utility helpers and a custom `style.css` for the main theme.
-
 ## What you'll find here
 
 - Clean, professional hero with profile card and CTAs

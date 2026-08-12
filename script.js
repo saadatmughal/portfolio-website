@@ -371,50 +371,34 @@ function updateYear() {
 // Typing Effect for Hero Title (Optional)
 // ==========================================
 function initTypingEffect() {
-  const typingElement = document.querySelector('.hero-subtitle');
-  
-  if (typingElement) {
-    const text = typingElement.textContent;
-    const roles = [
-      'Software Engineer & Front-End Developer',
-      'Web Developer & Problem Solver',
-      'UI/UX Enthusiast & Coder',
-      'Software Engineer & Front-End Developer'
-    ];
-    
-    let roleIndex = 0;
-    let charIndex = 0;
-    let isDeleting = false;
-    let currentRole = roles[roleIndex];
+  const el = document.getElementById('hero-role');
+  if (!el) return;
 
-    function type() {
-      if (isDeleting) {
-        typingElement.textContent = currentRole.substring(0, charIndex - 1);
-        charIndex--;
-      } else {
-        typingElement.textContent = currentRole.substring(0, charIndex + 1);
-        charIndex++;
-      }
+  const roles = ['Junior SQA Engineer', 'Manual Tester', 'API Tester'];
+  let roleIndex = 0;
+  let charIndex = 0;
+  let isDeleting = false;
 
-      let typeSpeed = isDeleting ? 50 : 100;
+  function tick() {
+    const currentRole = roles[roleIndex];
+    charIndex = isDeleting ? charIndex - 1 : charIndex + 1;
+    el.textContent = currentRole.substring(0, charIndex);
 
-      if (!isDeleting && charIndex === currentRole.length) {
-        typeSpeed = 2000; // Pause at end
-        isDeleting = true;
-      } else if (isDeleting && charIndex === 0) {
-        isDeleting = false;
-        roleIndex = (roleIndex + 1) % roles.length;
-        currentRole = roles[roleIndex];
-        typeSpeed = 500; // Pause before typing next role
-      }
+    let delay = isDeleting ? 50 : 100;
 
-      // Uncomment to enable typing effect
-      // setTimeout(type, typeSpeed);
+    if (!isDeleting && charIndex === currentRole.length) {
+      isDeleting = true;
+      delay = 2000;
+    } else if (isDeleting && charIndex === 0) {
+      isDeleting = false;
+      roleIndex = (roleIndex + 1) % roles.length;
+      delay = 400;
     }
 
-    // Uncomment to start typing effect
-    // type();
+    setTimeout(tick, delay);
   }
+
+  tick();
 }
 
 // ==========================================

@@ -1921,5 +1921,4 @@ ul {
   border-radius: 1rem;
   box-shadow: var(--shadow-md);
   border: 1px solid var(--border-color);
-  transition: all 0.3s ease;
-}
+  transition: all 0.3s}

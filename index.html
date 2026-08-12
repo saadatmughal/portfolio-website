@@ -22,62 +22,47 @@
 </head>
 
 <body class="scroll-smooth">
-    <!-- ===== Header & Navbar ===== -->
-    <header class="header" aria-label="Main navigation">
-        <nav class="nav-container" role="navigation">
-            <a href="#home" class="logo-link" aria-label="Home">
-                <img src="profileSA.svg" alt="logo" class="logo-img" />
-                <span class="logo-text">Saadat Ali</span>
+    <!-- ===== Sidebar Navigation ===== -->
+    <aside class="sidebar" aria-label="Main navigation">
+        <div class="sidebar-inner">
+            <a href="#home" class="sidebar-logo" aria-label="Home">
+                <img src="profileSA.svg" alt="logo" class="sidebar-logo-img" />
+                <span class="sidebar-logo-text">Saadat Ali</span>
             </a>
 
-            <!-- Desktop Menu -->
-            <ul class="nav-menu desktop-menu" role="menubar">
-                <li role="none">
-                    <a role="menuitem" href="#home" class="nav-link">Home</a>
-                </li>
-                <li role="none">
-                    <a role="menuitem" href="#about" class="nav-link">About</a>
-                </li>
-                <li role="none">
-                    <a role="menuitem" href="#education" class="nav-link">Education</a>
-                </li>
-                <li role="none">
-                    <a role="menuitem" href="#skills" class="nav-link">Skills</a>
-                </li>
-                <li role="none">
-                    <a role="menuitem" href="#projects" class="nav-link">Projects</a>
-                </li>
-                <li role="none">
-                    <a role="menuitem" href="#certifications" class="nav-link">Certifications</a>
-                </li>
-                <li role="none">
-                    <a role="menuitem" href="#contact" class="nav-link">Contact</a>
-                </li>
-            </ul>
+            <nav class="sidebar-nav" role="navigation">
+                <ul class="sidebar-nav-list" role="menubar">
+                    <li role="none"><a role="menuitem" href="#home" class="sidebar-nav-link"><span class="sidebar-nav-icon">🏠</span>Home</a></li>
+                    <li role="none"><a role="menuitem" href="#about" class="sidebar-nav-link"><span class="sidebar-nav-icon">👤</span>About</a></li>
+                    <li role="none"><a role="menuitem" href="#education" class="sidebar-nav-link"><span class="sidebar-nav-icon">🎓</span>Education</a></li>
+                    <li role="none"><a role="menuitem" href="#skills" class="sidebar-nav-link"><span class="sidebar-nav-icon">🛠️</span>Skills</a></li>
+                    <li role="none"><a role="menuitem" href="#projects" class="sidebar-nav-link"><span class="sidebar-nav-icon">📁</span>Projects</a></li>
+                    <li role="none"><a role="menuitem" href="#certifications" class="sidebar-nav-link"><span class="sidebar-nav-icon">🏆</span>Certifications</a></li>
+                    <li role="none"><a role="menuitem" href="#contact" class="sidebar-nav-link"><span class="sidebar-nav-icon">✉️</span>Contact</a></li>
+                </ul>
+            </nav>
 
-            <!-- Mobile Hamburger -->
-            <button id="menu-toggle" aria-expanded="false" class="hamburger" aria-label="Toggle navigation menu">
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-            </button>
-        </nav>
-
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
-            <ul class="mobile-menu-list">
-                <li><a href="#home" class="mobile-link">Home</a></li>
-                <li><a href="#about" class="mobile-link">About</a></li>
-                <li><a href="#education" class="mobile-link">Education</a></li>
-                <li><a href="#skills" class="mobile-link">Skills</a></li>
-                <li><a href="#projects" class="mobile-link">Projects</a></li>
-                <li>
-                    <a href="#certifications" class="mobile-link">Certifications</a>
-                </li>
-                <li><a href="#contact" class="mobile-link">Contact</a></li>
-            </ul>
+            <div class="sidebar-socials">
+                <a href="https://github.com/saadatmughal" target="_blank" aria-label="GitHub" class="sidebar-social-link">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.75 5.48.75 11.74c0 4.96 3.22 9.17 7.69 10.65.56.1.77-.24.77-.54 0-.27-.01-1-.01-1.95-3.13.68-3.8-1.52-3.8-1.52-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.16 1.71 1.16 1 .71 2.62.51 3.26.39.1-.3.39-.51.71-.63-2.5-.28-5.12-1.25-5.12-5.58 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.42.11-2.96 0 0 .95-.31 3.12 1.16.9-.25 1.86-.38 2.82-.38.96 0 1.92.13 2.82.38 2.17-1.47 3.12-1.16 3.12-1.16.61 1.54.23 2.68.11 2.96.72.79 1.16 1.8 1.16 3.02 0 4.34-2.63 5.3-5.12 5.58.4.35.75 1.03.75 2.08 0 1.5-.01 2.71-.01 3.08 0 .31.21.65.78.54 4.47-1.48 7.69-5.69 7.69-10.65C23.25 5.48 18.27.5 12 .5z" /></svg>
+                </a>
+                <a href="https://linkedin.com/in/saadat-ali-493388370" target="_blank" aria-label="LinkedIn" class="sidebar-social-link">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.25 8.25h4.5V24h-4.5V8.25zM9.75 8.25h4.32v2.14h.06c.6-1.13 2.06-2.32 4.24-2.32 4.54 0 5.38 2.99 5.38 6.88V24h-4.5v-7.5c0-1.79-.03-4.09-2.49-4.09-2.49 0-2.87 1.94-2.87 3.97V24h-4.5V8.25z" /></svg>
+                </a>
+                <a href="mailto:saadatali7232@gmail.com" target="_blank" aria-label="Email" class="sidebar-social-link">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" /></svg>
+                </a>
+            </div>
         </div>
-    </header>
+    </aside>
+
+    <button id="sidebar-toggle" class="sidebar-toggle" aria-expanded="false" aria-controls="main-sidebar" aria-label="Toggle navigation menu">
+        <span class="sidebar-toggle-line"></span>
+        <span class="sidebar-toggle-line"></span>
+        <span class="sidebar-toggle-line"></span>
+    </button>
+
+    <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
 
     <!-- ===== Main Content ===== -->
     <main class="main-content">

@@ -194,7 +194,7 @@ ul {
    Contact Section
 ------------------------------ */
 .contact-section {
-  background: white;
+  background-color: var(--background-color);
 }
 
 .contact-wrapper {
@@ -321,7 +321,8 @@ ul {
   align-items: flex-start;
   gap: 1rem;
   padding: 1rem;
-  background: white;
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
   border-radius: 0.75rem;
   transition: all 0.3s ease;
 }

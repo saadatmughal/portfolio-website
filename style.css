@@ -976,6 +976,29 @@ ul {
   z-index: 99;
 }
 
+@media (max-width: 991px) {
+  .sidebar {
+    transform: translateX(-100%);
+    box-shadow: var(--shadow-xl);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .sidebar-toggle {
+    display: flex;
+  }
+
+  .sidebar-backdrop.open {
+    display: block;
+  }
+
+  body.sidebar-locked {
+    overflow: hidden;
+  }
+}
+
 /* ------------------------------
    Main Content
 ------------------------------ */

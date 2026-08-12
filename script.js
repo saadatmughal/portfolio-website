@@ -23,64 +23,37 @@ document.addEventListener('DOMContentLoaded', function() {
 // Mobile Menu Toggle
 // ==========================================
 function initMobileMenu() {
-  const menuToggle = document.getElementById('menu-toggle');
-  const mobileMenu = document.getElementById('mobile-menu');
-  const mobileLinks = document.querySelectorAll('.mobile-link');
+  const toggle = document.getElementById('sidebar-toggle');
+  const sidebar = document.querySelector('.sidebar');
+  const backdrop = document.getElementById('sidebar-backdrop');
+  const links = document.querySelectorAll('.sidebar-nav-link');
 
-  if (menuToggle && mobileMenu) {
-    menuToggle.addEventListener('click', function() {
-      const isExpanded = this.getAttribute('aria-expanded') === 'true';
-      
-      // Toggle menu
-      this.setAttribute('aria-expanded', !isExpanded);
-      mobileMenu.classList.toggle('active');
-      mobileMenu.setAttribute('aria-hidden', isExpanded);
-      
-      // Animate hamburger
-      const lines = this.querySelectorAll('.hamburger-line');
-      if (!isExpanded) {
-        lines[0].style.transform = 'rotate(45deg) translateY(10px)';
-        lines[1].style.opacity = '0';
-        lines[2].style.transform = 'rotate(-45deg) translateY(-10px)';
-      } else {
-        lines[0].style.transform = 'none';
-        lines[1].style.opacity = '1';
-        lines[2].style.transform = 'none';
-      }
-    });
+  if (!toggle || !sidebar || !backdrop) return;
 
-    // Close menu when clicking on a link
-    mobileLinks.forEach(link => {
-      link.addEventListener('click', function() {
-        mobileMenu.classList.remove('active');
-        mobileMenu.setAttribute('aria-hidden', 'true');
-        menuToggle.setAttribute('aria-expanded', 'false');
-        
-        // Reset hamburger
-        const lines = menuToggle.querySelectorAll('.hamburger-line');
-        lines[0].style.transform = 'none';
-        lines[1].style.opacity = '1';
-        lines[2].style.transform = 'none';
-      });
-    });
-
-    // Close menu when clicking outside
-    document.addEventListener('click', function(event) {
-      if (!menuToggle.contains(event.target) && !mobileMenu.contains(event.target)) {
-        if (mobileMenu.classList.contains('active')) {
-          mobileMenu.classList.remove('active');
-          mobileMenu.setAttribute('aria-hidden', 'true');
-          menuToggle.setAttribute('aria-expanded', 'false');
-          
-          // Reset hamburger
-          const lines = menuToggle.querySelectorAll('.hamburger-line');
-          lines[0].style.transform = 'none';
-          lines[1].style.opacity = '1';
-          lines[2].style.transform = 'none';
-        }
-      }
-    });
+  function openSidebar() {
+    sidebar.classList.add('open');
+    backdrop.classList.add('open');
+    toggle.setAttribute('aria-expanded', 'true');
+    document.body.classList.add('sidebar-locked');
   }
+
+  function closeSidebar() {
+    sidebar.classList.remove('open');
+    backdrop.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+    document.body.classList.remove('sidebar-locked');
+  }
+
+  toggle.addEventListener('click', function() {
+    const isOpen = sidebar.classList.contains('open');
+    isOpen ? closeSidebar() : openSidebar();
+  });
+
+  backdrop.addEventListener('click', closeSidebar);
+
+  links.forEach(function(link) {
+    link.addEventListener('click', closeSidebar);
+  });
 }
 
 // ==========================================

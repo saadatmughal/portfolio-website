@@ -507,15 +507,9 @@ initActiveNavigation();
 // ==========================================
 const activeNavStyle = document.createElement('style');
 activeNavStyle.textContent = `
-  .nav-link.active {
-    color: var(--primary);
-  }
-  .nav-link.active::after {
-    width: 100%;
-  }
-  .mobile-link.active {
-    color: var(--primary);
-    font-weight: 600;
+  .sidebar-nav-link.active {
+    color: var(--default-color);
+    background-color: color-mix(in srgb, var(--accent-highlight), transparent 85%);
   }
 `;
 document.head.appendChild(activeNavStyle);
@@ -565,8 +559,8 @@ window.addEventListener('scroll', debouncedAnimateOnScroll);
 // ==========================================
 // Console Welcome Message
 // ==========================================
-console.log('%c👋 Welcome to Saadat Ali\'s Portfolio!', 'color: #6366f1; font-size: 20px; font-weight: bold;');
-console.log('%c🚀 Built with HTML, CSS, and JavaScript', 'color: #ec4899; font-size: 14px;');
+console.log('%c👋 Welcome to Saadat Ali\'s Portfolio!', 'color: #22d3ee; font-size: 20px; font-weight: bold;');
+console.log('%c🚀 Built with HTML, CSS, and JavaScript', 'color: #22d3ee; font-size: 14px;');
 console.log('%c💼 Interested in working together? Contact me!', 'color: #10b981; font-size: 14px;');
 
 // ==========================================

@@ -74,7 +74,6 @@ ul {
 .cert-card:hover {
   transform: translateY(-5px);
   box-shadow: var(--shadow-xl);
-  background: linear-gradient(135deg, #e0e7ff 0%, white 100%);
 }
 
 .cert-icon {
@@ -120,7 +119,7 @@ ul {
    Interests Section
 ------------------------------ */
 .interests-section {
-  background: linear-gradient(135deg, #fef3f8 0%, #f0f9ff 100%);
+  background-color: var(--background-color);
 }
 
 .interests-grid {
@@ -214,7 +213,7 @@ ul {
 
 /* Contact Form */
 .contact-form-container {
-  background: linear-gradient(135deg, #f0f9ff 0%, #fef3f8 100%);
+  background-color: var(--surface-color);
   padding: 2.5rem;
   border-radius: 1rem;
   box-shadow: var(--shadow-md);
@@ -810,30 +809,29 @@ ul {
 }
 
 ::-webkit-scrollbar-track {
-  background: var(--bg-secondary);
+  background: var(--surface-color);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: linear-gradient(135deg, var(--primary), var(--accent));
+  background: linear-gradient(135deg, var(--accent-highlight), var(--accent-highlight-light));
   border-radius: 5px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: var(--primary-dark);
+  background: var(--accent-highlight);
 }
 
 /* ------------------------------
    Selection Styling
 ------------------------------ */
 ::selection {
-  background: var(--primary);
-  color: white;
+  background: var(--accent-highlight);
+  color: var(--background-color);
 }
 
 ::-moz-selection {
-  background: var(--primary);
-  color: white;
-} ease;
+  background: var(--accent-highlight);
+  color: var(--background-color);
 }
 
 /* ===== Sidebar Navigation ===== */
@@ -1026,7 +1024,7 @@ ul {
 .hero-section {
   min-height: 100vh;
   padding: 5rem 1.5rem;
-  background: linear-gradient(135deg, #f0f9ff 0%, #e0e7ff 50%, #fef3f8 100%);
+  background-color: var(--background-color);
   position: relative;
   overflow: hidden;
 }
@@ -1340,15 +1338,6 @@ ul {
   color: var(--accent-highlight);
 }
 
-@keyframes rotate {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
-}
-
 .profile-name {
   font-size: 1.5rem;
   font-weight: 700;
@@ -1480,7 +1469,7 @@ ul {
    About Section
 ------------------------------ */
 .about-section {
-  background: linear-gradient(to bottom, #fef3f8 0%, white 50%);
+  background-color: var(--background-color);
 }
 
 .about-content {
@@ -1552,7 +1541,7 @@ ul {
    Education Section
 ------------------------------ */
 .education-section {
-  background: linear-gradient(135deg, #e0e7ff 0%, #fef3f8 100%);
+  background-color: var(--background-color);
 }
 
 .timeline {
@@ -1681,7 +1670,7 @@ ul {
    Skills Section
 ------------------------------ */
 .skills-section {
-  background: white;
+  background-color: var(--background-color);
 }
 
 .skills-grid {
@@ -1766,7 +1755,7 @@ ul {
    Projects Section
 ------------------------------ */
 .projects-section {
-  background: linear-gradient(to bottom, #f0f9ff 0%, #e0e7ff 100%);
+  background-color: var(--background-color);
 }
 
 .projects-grid {
@@ -1903,7 +1892,7 @@ ul {
    Certifications Section
 ------------------------------ */
 .certifications-section {
-  background: white;
+  background-color: var(--background-color);
 }
 
 .certifications-grid {

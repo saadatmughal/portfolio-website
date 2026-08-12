@@ -1003,7 +1003,14 @@ ul {
    Main Content
 ------------------------------ */
 .main-content {
-  margin-top: 4.5rem;
+  margin-left: 260px;
+}
+
+@media (max-width: 991px) {
+  .main-content {
+    margin-left: 0;
+    padding-top: 4rem;
+  }
 }
 
 /* ------------------------------
@@ -1286,33 +1293,44 @@ ul {
   border: 1px solid var(--border-color);
 }
 
-.profile-image-container {
+.hero-photo-blob {
   position: relative;
-  width: 10rem;
-  height: 10rem;
-  margin: 0 auto 1.5rem;
+  width: 260px;
+  height: 260px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-photo-blob::before {
+  content: "";
+  position: absolute;
+  inset: -20px;
+  background: linear-gradient(135deg, var(--accent-highlight), var(--accent-highlight-light));
+  border-radius: 42% 58% 65% 35% / 45% 45% 55% 55%;
+  opacity: 0.35;
+  z-index: 0;
+  animation: blobMove 8s ease-in-out infinite;
+}
+
+@keyframes blobMove {
+  0%, 100% { border-radius: 42% 58% 65% 35% / 45% 45% 55% 55%; }
+  50% { border-radius: 58% 42% 35% 65% / 55% 55% 45% 45%; }
 }
 
 .profile-image {
+  position: relative;
+  z-index: 1;
   width: 100%;
   height: 100%;
   border-radius: 50%;
   object-fit: cover;
-  box-shadow: var(--shadow-lg);
-  position: relative;
-  z-index: 1;
+  border: 4px solid var(--surface-color);
 }
 
-.profile-ring {
-  position: absolute;
-  top: -0.5rem;
-  left: -0.5rem;
-  right: -0.5rem;
-  bottom: -0.5rem;
-  border: 3px solid var(--primary);
-  border-radius: 50%;
-  animation: rotate 10s linear infinite;
-  opacity: 0.3;
+.hero-role {
+  color: var(--accent-highlight);
 }
 
 @keyframes rotate {

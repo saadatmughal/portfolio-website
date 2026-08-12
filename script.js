@@ -60,28 +60,13 @@ function initMobileMenu() {
 // Scroll Effects (Header & Animations)
 // ==========================================
 function initScrollEffects() {
-  const header = document.querySelector('.header');
   let lastScroll = 0;
 
   window.addEventListener('scroll', function() {
     const currentScroll = window.pageYOffset;
 
-    // Add shadow to header when scrolled
-    if (currentScroll > 50) {
-      header.classList.add('scrolled');
-    } else {
-      header.classList.remove('scrolled');
-    }
-
-    // Hide/show header on scroll (optional)
-    // Uncomment if you want auto-hiding header
-    /*
-    if (currentScroll > lastScroll && currentScroll > 100) {
-      header.style.transform = 'translateY(-100%)';
-    } else {
-      header.style.transform = 'translateY(0)';
-    }
-    */
+    // NOTE: the layout uses a fixed left sidebar (not a top header bar),
+    // so there is no "scrolled" visual state to toggle here anymore.
 
     lastScroll = currentScroll;
 
@@ -144,7 +129,7 @@ function initSmoothScrolling() {
       if (target) {
         e.preventDefault();
         
-        const headerHeight = document.querySelector('.header').offsetHeight;
+        const headerHeight = 0;
         const targetPosition = target.offsetTop - headerHeight - 20;
         
         window.scrollTo({
@@ -475,7 +460,7 @@ function createParticles() {
 // ==========================================
 function initActiveNavigation() {
   const sections = document.querySelectorAll('section[id]');
-  const navLinks = document.querySelectorAll('.nav-link, .mobile-link');
+  const navLinks = document.querySelectorAll('.sidebar-nav-link');
 
   window.addEventListener('scroll', () => {
     let current = '';

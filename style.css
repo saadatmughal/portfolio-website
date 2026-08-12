@@ -98,7 +98,8 @@ ul {
 .cert-title {
   font-size: 1.25rem;
   font-weight: 700;
-  color: var(--text-primary);
+  color: var(--heading-color);
+  font-family: var(--font-heading);
   margin-bottom: 0.5rem;
 }
 
@@ -111,7 +112,7 @@ ul {
 
 .cert-description {
   font-size: 0.95rem;
-  color: var(--text-secondary);
+  color: var(--text-muted);
   line-height: 1.6;
 }
 
@@ -143,7 +144,7 @@ ul {
 }
 
 .interest-card {
-  background: white;
+  background-color: var(--surface-color);
   padding: 2rem;
   border-radius: 1rem;
   box-shadow: var(--shadow-md);
@@ -178,13 +179,14 @@ ul {
 .interest-title {
   font-size: 1.25rem;
   font-weight: 700;
-  color: var(--text-primary);
+  color: var(--heading-color);
+  font-family: var(--font-heading);
   margin-bottom: 0.75rem;
 }
 
 .interest-text {
   font-size: 0.95rem;
-  color: var(--text-secondary);
+  color: var(--text-muted);
   line-height: 1.6;
 }
 
@@ -1252,12 +1254,12 @@ ul {
 
 .tech-tag {
   padding: 0.5rem 1rem;
-  background: white;
-  border: 1px solid var(--border-color);
+  background-color: color-mix(in srgb, var(--accent-highlight), transparent 85%);
+  border: 1px solid color-mix(in srgb, var(--accent-highlight), transparent 70%);
   border-radius: 0.5rem;
   font-size: 0.875rem;
   font-weight: 500;
-  color: var(--text-secondary);
+  color: var(--accent-highlight-light);
   transition: all 0.3s ease;
 }
 
@@ -1438,7 +1440,8 @@ ul {
   display: inline-block;
   padding: 0.5rem 1rem;
   background: linear-gradient(135deg, var(--primary), var(--accent));
-  color: white;
+  color: var(--accent-highlight);
+  font-family: var(--font-nav);
   font-size: 0.875rem;
   font-weight: 600;
   border-radius: 2rem;
@@ -1450,7 +1453,8 @@ ul {
 .section-title {
   font-size: 2.5rem;
   font-weight: 800;
-  color: var(--text-primary);
+  color: var(--heading-color);
+  font-family: var(--font-heading);
   margin-bottom: 1rem;
 }
 
@@ -1506,7 +1510,7 @@ ul {
 
 .highlight-card {
   padding: 1.5rem;
-  background: white;
+  background-color: var(--surface-color);
   border-radius: 1rem;
   box-shadow: var(--shadow-md);
   border: 1px solid var(--border-color);
@@ -1529,12 +1533,13 @@ ul {
 .highlight-title {
   font-size: 1.25rem;
   font-weight: 700;
-  color: var(--text-primary);
+  color: var(--heading-color);
+  font-family: var(--font-heading);
   margin-bottom: 0.5rem;
 }
 
 .highlight-text {
-  color: var(--text-secondary);
+  color: var(--text-muted);
   line-height: 1.6;
 }
 
@@ -1581,7 +1586,7 @@ ul {
 }
 
 .timeline-content {
-  background: white;
+  background-color: var(--surface-color);
   padding: 2rem;
   border-radius: 1rem;
   box-shadow: var(--shadow-md);
@@ -1608,13 +1613,14 @@ ul {
 .timeline-title {
   font-size: 1.5rem;
   font-weight: 700;
-  color: var(--text-primary);
+  color: var(--heading-color);
+  font-family: var(--font-heading);
   margin-bottom: 0.5rem;
 }
 
 .timeline-institution {
   font-size: 1rem;
-  color: var(--text-secondary);
+  color: var(--text-muted);
   margin-bottom: 1rem;
 }
 
@@ -1645,8 +1651,25 @@ ul {
 
 .timeline-subjects {
   font-size: 0.95rem;
-  color: var(--text-secondary);
+  color: var(--text-muted);
   line-height: 1.6;
+}
+
+/* ------------------------------
+   Experience Section
+------------------------------ */
+.experience-card {
+  background-color: var(--surface-color);
+  border: 1px solid var(--border-color);
+}
+
+.experience-card h3 {
+  color: var(--heading-color);
+  font-family: var(--font-heading);
+}
+
+.experience-list {
+  color: var(--text-muted);
 }
 
 /* ------------------------------
@@ -1675,7 +1698,7 @@ ul {
 }
 
 .skill-category {
-  background: linear-gradient(135deg, #f0f9ff 0%, #fef3f8 100%);
+  background-color: var(--surface-color);
   padding: 2rem;
   border-radius: 1rem;
   box-shadow: var(--shadow-md);
@@ -1704,7 +1727,8 @@ ul {
 .category-title {
   font-size: 1.5rem;
   font-weight: 700;
-  color: var(--text-primary);
+  color: var(--heading-color);
+  font-family: var(--font-heading);
 }
 
 .skill-tags {
@@ -1715,12 +1739,12 @@ ul {
 
 .skill-tag {
   padding: 0.625rem 1rem;
-  background: white;
-  border: 1px solid var(--border-color);
+  background-color: color-mix(in srgb, var(--accent-highlight), transparent 85%);
+  border: 1px solid color-mix(in srgb, var(--accent-highlight), transparent 70%);
   border-radius: 0.75rem;
   font-size: 0.9rem;
   font-weight: 500;
-  color: var(--text-secondary);
+  color: var(--accent-highlight-light);
   transition: all 0.3s ease;
   cursor: default;
 }
@@ -1759,7 +1783,7 @@ ul {
 }
 
 .project-card {
-  background: white;
+  background-color: var(--surface-color);
   border-radius: 1rem;
   overflow: hidden;
   box-shadow: var(--shadow-md);
@@ -1797,12 +1821,13 @@ ul {
 
 .project-badge {
   padding: 0.5rem 1rem;
-  background: rgba(255, 255, 255, 0.95);
+  background-color: color-mix(in srgb, var(--accent-highlight), transparent 85%);
+  border: 1px solid color-mix(in srgb, var(--accent-highlight), transparent 70%);
   backdrop-filter: blur(10px);
   border-radius: 2rem;
   font-size: 0.75rem;
   font-weight: 600;
-  color: var(--primary);
+  color: var(--accent-highlight-light);
 }
 
 .project-content {
@@ -1812,13 +1837,14 @@ ul {
 .project-title {
   font-size: 1.25rem;
   font-weight: 700;
-  color: var(--text-primary);
+  color: var(--heading-color);
+  font-family: var(--font-heading);
   margin-bottom: 1rem;
 }
 
 .project-description {
   font-size: 0.95rem;
-  color: var(--text-secondary);
+  color: var(--text-muted);
   line-height: 1.6;
   margin-bottom: 1.5rem;
 }
@@ -1832,11 +1858,12 @@ ul {
 
 .tech-badge {
   padding: 0.375rem 0.75rem;
-  background: var(--bg-secondary);
+  background-color: color-mix(in srgb, var(--accent-highlight), transparent 85%);
+  border: 1px solid color-mix(in srgb, var(--accent-highlight), transparent 70%);
   border-radius: 0.5rem;
   font-size: 0.8rem;
   font-weight: 500;
-  color: var(--text-secondary);
+  color: var(--accent-highlight-light);
 }
 
 .project-links {
@@ -1889,9 +1916,10 @@ ul {
 }
 
 .cert-card {
-  background: linear-gradient(135deg, #f0f9ff 0%, white 100%);
+  background-color: var(--surface-color);
   padding: 2rem;
   border-radius: 1rem;
   box-shadow: var(--shadow-md);
   border: 1px solid var(--border-color);
-  transition: all 0.3s}
+  transition: all 0.3s ease;
+}

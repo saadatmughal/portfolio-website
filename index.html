@@ -8,10 +8,10 @@
         content="Saadat Ali - Software Engineer Portfolio showcasing skills, projects, education, and experience in web development and software engineering." />
     <title>Saadat Ali | Software Engineer Portfolio</title>
 
-    <!-- Google Font: Inter -->
+    <!-- Google Fonts: Poppins (headings) + Inter (body) -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
         rel="stylesheet" />
 
     <!-- External CSS -->
@@ -22,48 +22,36 @@
 </head>
 
 <body class="scroll-smooth">
-    <!-- ===== Header & Navbar ===== -->
-    <header class="header" aria-label="Main navigation">
-        <nav class="nav-container" role="navigation">
-            <a href="#home" class="logo-link" aria-label="Home">
-                <img src="profileSA.svg" alt="logo" class="logo-img" />
-                <span class="logo-text">Saadat Ali</span>
+    <!-- ===== Top Navigation ===== -->
+    <header class="navbar" aria-label="Main navigation">
+        <div class="navbar-container">
+            <a href="#home" class="navbar-logo" aria-label="Home">
+                <img src="profileSA.svg" alt="logo" class="navbar-logo-img" />
+                <span class="navbar-logo-text">Saadat Ali</span>
             </a>
 
-            <!-- Desktop Menu -->
-            <ul class="nav-menu desktop-menu" role="menubar">
-                <li role="none">
-                    <a role="menuitem" href="#home" class="nav-link">Home</a>
-                </li>
-                <li role="none">
-                    <a role="menuitem" href="#about" class="nav-link">About</a>
-                </li>
-                <li role="none">
-                    <a role="menuitem" href="#education" class="nav-link">Education</a>
-                </li>
-                <li role="none">
-                    <a role="menuitem" href="#skills" class="nav-link">Skills</a>
-                </li>
-                <li role="none">
-                    <a role="menuitem" href="#projects" class="nav-link">Projects</a>
-                </li>
-                <li role="none">
-                    <a role="menuitem" href="#certifications" class="nav-link">Certifications</a>
-                </li>
-                <li role="none">
-                    <a role="menuitem" href="#contact" class="nav-link">Contact</a>
-                </li>
-            </ul>
+            <nav class="navbar-nav" role="navigation">
+                <ul class="nav-links" role="menubar">
+                    <li role="none"><a role="menuitem" href="#home" class="nav-link">Home</a></li>
+                    <li role="none"><a role="menuitem" href="#about" class="nav-link">About</a></li>
+                    <li role="none"><a role="menuitem" href="#education" class="nav-link">Education</a></li>
+                    <li role="none"><a role="menuitem" href="#skills" class="nav-link">Skills</a></li>
+                    <li role="none"><a role="menuitem" href="#projects" class="nav-link">Projects</a></li>
+                    <li role="none"><a role="menuitem" href="#certifications" class="nav-link">Certifications</a></li>
+                    <li role="none"><a role="menuitem" href="#interests" class="nav-link">Interests</a></li>
+                    <li role="none"><a role="menuitem" href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
 
-            <!-- Mobile Hamburger -->
-            <button id="menu-toggle" aria-expanded="false" class="hamburger" aria-label="Toggle navigation menu">
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
+            <a href="#contact" class="navbar-cta">Get In Touch</a>
+
+            <button id="nav-toggle" class="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation menu">
+                <span class="nav-toggle-line"></span>
+                <span class="nav-toggle-line"></span>
+                <span class="nav-toggle-line"></span>
             </button>
-        </nav>
+        </div>
 
-        <!-- Mobile Menu -->
         <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
             <ul class="mobile-menu-list">
                 <li><a href="#home" class="mobile-link">Home</a></li>
@@ -71,9 +59,8 @@
                 <li><a href="#education" class="mobile-link">Education</a></li>
                 <li><a href="#skills" class="mobile-link">Skills</a></li>
                 <li><a href="#projects" class="mobile-link">Projects</a></li>
-                <li>
-                    <a href="#certifications" class="mobile-link">Certifications</a>
-                </li>
+                <li><a href="#certifications" class="mobile-link">Certifications</a></li>
+                <li><a href="#interests" class="mobile-link">Interests</a></li>
                 <li><a href="#contact" class="mobile-link">Contact</a></li>
             </ul>
         </div>
@@ -130,6 +117,44 @@
                         </a>
                     </div>
 
+                    <div class="hero-social">
+                        <a href="https://github.com/saadatmughal" target="_blank" aria-label="GitHub" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 .5C5.73.5.75 5.48.75 11.74c0 4.96 3.22 9.17 7.69 10.65.56.1.77-.24.77-.54 0-.27-.01-1-.01-1.95-3.13.68-3.8-1.52-3.8-1.52-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.16 1.71 1.16 1 .71 2.62.51 3.26.39.1-.3.39-.51.71-.63-2.5-.28-5.12-1.25-5.12-5.58 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.42.11-2.96 0 0 .95-.31 3.12 1.16.9-.25 1.86-.38 2.82-.38.96 0 1.92.13 2.82.38 2.17-1.47 3.12-1.16 3.12-1.16.61 1.54.23 2.68.11 2.96.72.79 1.16 1.8 1.16 3.02 0 4.34-2.63 5.3-5.12 5.58.4.35.75 1.03.75 2.08 0 1.5-.01 2.71-.01 3.08 0 .31.21.65.78.54 4.47-1.48 7.69-5.69 7.69-10.65C23.25 5.48 18.27.5 12 .5z" />
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com/in/saadat-ali-493388370" target="_blank" aria-label="LinkedIn" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.25 8.25h4.5V24h-4.5V8.25zM9.75 8.25h4.32v2.14h.06c.6-1.13 2.06-2.32 4.24-2.32 4.54 0 5.38 2.99 5.38 6.88V24h-4.5v-7.5c0-1.79-.03-4.09-2.49-4.09-2.49 0-2.87 1.94-2.87 3.97V24h-4.5V8.25z" />
+                            </svg>
+                        </a>
+                        <a href="mailto:saadatali7232@gmail.com" target="_blank" aria-label="Email" class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                            </svg>
+                        </a>
+                    </div>
+
+                    <div class="profile-stats">
+                        <div class="stat-item">
+                            <span class="stat-value">4+</span>
+                            <span class="stat-label">Years Learning</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-value">10+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-value">15+</span>
+                            <span class="stat-label">Skills</span>
+                        </div>
+                    </div>
+
                     <div class="tech-stack">
                         <span class="tech-label">Tech Stack:</span>
                         <div class="tech-icons">
@@ -143,57 +168,10 @@
                     </div>
                 </div>
 
-                <!-- Right: Profile card -->
+                <!-- Right: Profile photo -->
                 <div class="hero-image-wrapper">
-                    <div class="profile-card">
-                        <div class="profile-image-container">
-                            <img src="profileSA.svg" alt="Saadat Ali" class="profile-image" />
-                            <div class="profile-ring"></div>
-                        </div>
-
-                        <h3 class="profile-name">Saadat Ali</h3>
-                        <p class="profile-title">Software Engineer</p>
-
-                        <div class="profile-stats">
-                            <div class="stat-item">
-                                <span class="stat-value">4+</span>
-                                <span class="stat-label">Years Learning</span>
-                            </div>
-                            <div class="stat-divider"></div>
-                            <div class="stat-item">
-                                <span class="stat-value">10+</span>
-                                <span class="stat-label">Projects</span>
-                            </div>
-                            <div class="stat-divider"></div>
-                            <div class="stat-item">
-                                <span class="stat-value">15+</span>
-                                <span class="stat-label">Skills</span>
-                            </div>
-                        </div>
-
-                        <div class="social-links">
-                            <a href="https://github.com/saadatmughal" target="_blank" aria-label="GitHub"
-                                class="social-link">
-                                <svg viewBox="0 0 24 24" fill="currentColor">
-                                    <path
-                                        d="M12 .5C5.73.5.75 5.48.75 11.74c0 4.96 3.22 9.17 7.69 10.65.56.1.77-.24.77-.54 0-.27-.01-1-.01-1.95-3.13.68-3.8-1.52-3.8-1.52-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.16 1.71 1.16 1 .71 2.62.51 3.26.39.1-.3.39-.51.71-.63-2.5-.28-5.12-1.25-5.12-5.58 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.42.11-2.96 0 0 .95-.31 3.12 1.16.9-.25 1.86-.38 2.82-.38.96 0 1.92.13 2.82.38 2.17-1.47 3.12-1.16 3.12-1.16.61 1.54.23 2.68.11 2.96.72.79 1.16 1.8 1.16 3.02 0 4.34-2.63 5.3-5.12 5.58.4.35.75 1.03.75 2.08 0 1.5-.01 2.71-.01 3.08 0 .31.21.65.78.54 4.47-1.48 7.69-5.69 7.69-10.65C23.25 5.48 18.27.5 12 .5z" />
-                                </svg>
-                            </a>
-                            <a href="https://linkedin.com/in/saadat-ali-493388370" target="_blank" aria-label="LinkedIn"
-                                class="social-link">
-                                <svg viewBox="0 0 24 24" fill="currentColor">
-                                    <path
-                                        d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.25 8.25h4.5V24h-4.5V8.25zM9.75 8.25h4.32v2.14h.06c.6-1.13 2.06-2.32 4.24-2.32 4.54 0 5.38 2.99 5.38 6.88V24h-4.5v-7.5c0-1.79-.03-4.09-2.49-4.09-2.49 0-2.87 1.94-2.87 3.97V24h-4.5V8.25z" />
-                                </svg>
-                            </a>
-                            <a href="mailto:saadatali@7232gmail.com" target="_blank" aria-label="Email"
-                                class="social-link">
-                                <svg viewBox="0 0 24 24" fill="currentColor">
-                                    <path
-                                        d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
-                                </svg>
-                            </a>
-                        </div>
+                    <div class="hero-photo-blob">
+                        <img src="profileSA.svg" alt="Saadat Ali" class="profile-image" />
                     </div>
                 </div>
             </div>
@@ -208,7 +186,46 @@
                 </div>
 
                 <div class="about-content">
-                    <div class="about-text">
+                    <div class="about-mini-card">
+                        <div class="about-mini-photo">
+                            <img src="profileSA.svg" alt="Saadat Ali" />
+                        </div>
+                        <h3 class="about-mini-name">Saadat Ali</h3>
+                        <p class="about-mini-title">Software Engineer</p>
+
+                        <div class="about-mini-contact">
+                            <div class="about-mini-contact-item">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                </svg>
+                                <span>saadatali7232@gmail.com</span>
+                            </div>
+                            <div class="about-mini-contact-item">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                </svg>
+                                <span>+92 317 1277397</span>
+                            </div>
+                            <div class="about-mini-contact-item">
+                                <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                </svg>
+                                <span>Islamabad, Pakistan</span>
+                            </div>
+                        </div>
+
+                        <div class="about-mini-actions">
+                            <a href="Saadat_CV.pdf" download class="btn btn-outline btn-full">Download CV</a>
+                            <a href="#contact" class="btn btn-primary btn-full">Let's Talk</a>
+                        </div>
+                    </div>
+
+                    <div class="about-main">
                         <p class="about-paragraph">
                             I am a Software Engineering graduate from NUML (National
                             University of Modern Languages) with a solid foundation in
@@ -230,40 +247,55 @@
                             in front-end development, web engineering, and creating
                             exceptional user experiences.
                         </p>
-                    </div>
 
-                    <div class="about-highlights">
-                        <div class="highlight-card">
-                            <svg class="highlight-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
-                            </svg>
-                            <h3 class="highlight-title">Innovative Thinker</h3>
-                            <p class="highlight-text">
-                                Creative problem-solving approach to software challenges
-                            </p>
+                        <div class="about-stats-row">
+                            <div class="about-stat-tile">
+                                <span class="stat-value">4+</span>
+                                <span class="stat-label">Years Learning</span>
+                            </div>
+                            <div class="about-stat-tile">
+                                <span class="stat-value">10+</span>
+                                <span class="stat-label">Projects</span>
+                            </div>
+                            <div class="about-stat-tile">
+                                <span class="stat-value">15+</span>
+                                <span class="stat-label">Skills</span>
+                            </div>
                         </div>
 
-                        <div class="highlight-card">
-                            <svg class="highlight-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
-                            </svg>
-                            <h3 class="highlight-title">Continuous Learner</h3>
-                            <p class="highlight-text">
-                                Always exploring new technologies and best practices
-                            </p>
-                        </div>
+                        <div class="about-highlights-compact">
+                            <div class="highlight-item">
+                                <svg class="highlight-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
+                                </svg>
+                                <div>
+                                    <h3 class="highlight-title">Innovative Thinker</h3>
+                                    <p class="highlight-text">Creative problem-solving approach to software challenges</p>
+                                </div>
+                            </div>
 
-                        <div class="highlight-card">
-                            <svg class="highlight-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
-                            </svg>
-                            <h3 class="highlight-title">Team Player</h3>
-                            <p class="highlight-text">
-                                Strong collaboration and communication skills
-                            </p>
+                            <div class="highlight-item">
+                                <svg class="highlight-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                                </svg>
+                                <div>
+                                    <h3 class="highlight-title">Continuous Learner</h3>
+                                    <p class="highlight-text">Always exploring new technologies and best practices</p>
+                                </div>
+                            </div>
+
+                            <div class="highlight-item">
+                                <svg class="highlight-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                                </svg>
+                                <div>
+                                    <h3 class="highlight-title">Team Player</h3>
+                                    <p class="highlight-text">Strong collaboration and communication skills</p>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -278,58 +310,49 @@
                     <h2 class="section-title">Education</h2>
                 </div>
 
-                <div class="timeline">
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-year">2025</span>
-                            <h3 class="timeline-title">
-                                Bachelor of Science (Software Engineering)
-                            </h3>
-                            <p class="timeline-institution">
-                                NUML — National University of Modern Languages, Rawalpindi
+                <div class="education-grid">
+                    <div class="education-card">
+                        <span class="education-year">2025</span>
+                        <h3 class="education-title">
+                            Bachelor of Science (Software Engineering)
+                        </h3>
+                        <p class="education-institution">
+                            NUML — National University of Modern Languages, Rawalpindi
+                        </p>
+                        <div class="timeline-details">
+                            <h4 class="details-heading">Major Courses:</h4>
+                            <ul class="course-list">
+                                <li>Requirement Engineering</li>
+                                <li>Web Engineering</li>
+                                <li>Object-Oriented Programming</li>
+                                <li>Software Quality Engineering</li>
+                                <li>Software Design & Architecture</li>
+                                <li>Software Construction & Development</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="education-card">
+                        <span class="education-year">2020</span>
+                        <h3 class="education-title">Intermediate in Computer Science</h3>
+                        <p class="education-institution">Higher Secondary Education</p>
+                        <div class="timeline-details">
+                            <p class="timeline-subjects">
+                                <strong>Subjects:</strong> Physics, Computer Science,
+                                Mathematics
                             </p>
-                            <div class="timeline-details">
-                                <h4 class="details-heading">Major Courses:</h4>
-                                <ul class="course-list">
-                                    <li>Requirement Engineering</li>
-                                    <li>Web Engineering</li>
-                                    <li>Object-Oriented Programming</li>
-                                    <li>Software Quality Engineering</li>
-                                    <li>Software Design & Architecture</li>
-                                    <li>Software Construction & Development</li>
-                                </ul>
-                            </div>
                         </div>
                     </div>
 
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-year">2020</span>
-                            <h3 class="timeline-title">Intermediate in Computer Science</h3>
-                            <p class="timeline-institution">Higher Secondary Education</p>
-                            <div class="timeline-details">
-                                <p class="timeline-subjects">
-                                    <strong>Subjects:</strong> Physics, Computer Science,
-                                    Mathematics
-                                </p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="timeline-item">
-                        <div class="timeline-dot"></div>
-                        <div class="timeline-content">
-                            <span class="timeline-year">2017</span>
-                            <h3 class="timeline-title">Matriculation</h3>
-                            <p class="timeline-institution">Secondary School Education</p>
-                            <div class="timeline-details">
-                                <p class="timeline-subjects">
-                                    <strong>Subjects:</strong> Physics, Chemistry, Computer
-                                    Science, Mathematics
-                                </p>
-                            </div>
+                    <div class="education-card">
+                        <span class="education-year">2017</span>
+                        <h3 class="education-title">Matriculation</h3>
+                        <p class="education-institution">Secondary School Education</p>
+                        <div class="timeline-details">
+                            <p class="timeline-subjects">
+                                <strong>Subjects:</strong> Physics, Chemistry, Computer
+                                Science, Mathematics
+                            </p>
                         </div>
                     </div>
                 </div>
@@ -408,7 +431,7 @@
             </div>
         </section>
 
-        <!-- ===== Projects Section ===== -->
+        <!-- ===== Projects Section ("Case Study" alternating layout) ===== -->
         <section id="projects" class="projects-section">
             <div class="section-container">
                 <div class="section-header">
@@ -416,9 +439,8 @@
                     <h2 class="section-title">Featured Projects</h2>
                 </div>
 
-                <div class="projects-grid">
-                    <!-- Project 1: YouTube Comment Analyzer -->
-                    <div class="project-card">
+                <div class="case-study-list">
+                    <div class="project-card case-study-item">
                         <div class="project-image">
                             <svg class="project-placeholder" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -428,7 +450,7 @@
                                 <span class="project-badge">Desktop Application</span>
                             </div>
                         </div>
-                        <div class="project-content">
+                        <div class="case-study-body">
                             <h3 class="project-title">Library Management System</h3>
                             <p class="project-description">
                                 A desktop application designed to efficiently manage library
@@ -441,11 +463,10 @@
                                 <span class="tech-badge">SQL</span>
                                 <span class="tech-badge">Database Design</span>
                             </div>
-
                         </div>
                     </div>
 
-                    <div class="project-card">
+                    <div class="project-card case-study-item">
                         <div class="project-image">
                             <svg class="project-placeholder" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -455,7 +476,7 @@
                                 <span class="project-badge">Web Application</span>
                             </div>
                         </div>
-                        <div class="project-content">
+                        <div class="case-study-body">
                             <h3 class="project-title">Youtube Comments Analyzer</h3>
                             <p class="project-description">
                                 AI-powered web tool that analyzes YouTube comments using ML to detect sentiment from
@@ -467,11 +488,10 @@
                                 <span class="tech-badge">Flask</span>
                                 <span class="tech-badge">MongoDB</span>
                             </div>
-
                         </div>
                     </div>
 
-                    <div class="project-card">
+                    <div class="project-card case-study-item">
                         <div class="project-image">
                             <svg class="project-placeholder" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -481,7 +501,7 @@
                                 <span class="project-badge">Web Application</span>
                             </div>
                         </div>
-                        <div class="project-content">
+                        <div class="case-study-body">
                             <h3 class="project-title">Room Booking System</h3>
                             <p class="project-description">
                                 Full-stack Room Booking solution built with modern web technologies, featuring user
@@ -492,11 +512,9 @@
                                 <span class="tech-badge">SQL</span>
                                 <span class="tech-badge">Database Design</span>
                             </div>
-
                         </div>
                     </div>
                 </div>
-            </div>
             </div>
         </section>
 
@@ -610,82 +628,78 @@
                     </p>
                 </div>
 
-                
+                <div class="contact-info">
+                    <div class="contact-info-card">
+                        <h3 class="contact-info-title">Let's Connect</h3>
+                        <p class="contact-info-text">
+                            Feel free to reach out through any of these channels. I
+                            typically respond within 24 hours.
+                        </p>
 
-                    <!-- Contact Info -->
-                    <div class="contact-info">
-                        <div class="contact-info-card">
-                            <h3 class="contact-info-title">Let's Connect</h3>
-                            <p class="contact-info-text">
-                                Feel free to reach out through any of these channels. I
-                                typically respond within 24 hours.
-                            </p>
-
-                            <div class="contact-details">
-                                <div class="contact-item">
-                                    <div class="contact-icon">
-                                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                                        </svg>
-                                    </div>
-                                    <div class="contact-text">
-                                        <span class="contact-label">Email</span>
-                                        <a href="mailto:saadatali@7232gmail.com" class="contact-value">
-                                            saadatali@7232gmail.com
-                                        </a>
-                                    </div>
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                                    </svg>
                                 </div>
-
-                                <div class="contact-item">
-                                    <div class="contact-icon">
-                                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
-                                        </svg>
-                                    </div>
-                                    <div class="contact-text">
-                                        <span class="contact-label">Phone</span>
-                                        <a href="tel:+923171277397" class="contact-value">
-                                            +92 317 1277397
-                                        </a>
-                                    </div>
-                                </div>
-
-                                <div class="contact-item">
-                                    <div class="contact-icon">
-                                        <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                                d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-                                        </svg>
-                                    </div>
-                                    <div class="contact-text">
-                                        <span class="contact-label">Location</span>
-                                        <span class="contact-value">Islamabad, Pakistan</span>
-                                    </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Email</span>
+                                    <a href="mailto:saadatali7232@gmail.com" class="contact-value">
+                                        saadatali7232@gmail.com
+                                    </a>
                                 </div>
                             </div>
 
-                            <div class="contact-social">
-                                <p class="contact-social-label">Follow me on:</p>
-                                <div class="social-links-large">
-                                    <a href="https://github.com/saadatmughal" aria-label="GitHub" class="social-link-large">
-                                        <svg viewBox="0 0 24 24" fill="currentColor">
-                                            <path
-                                                d="M12 .5C5.73.5.75 5.48.75 11.74c0 4.96 3.22 9.17 7.69 10.65.56.1.77-.24.77-.54 0-.27-.01-1-.01-1.95-3.13.68-3.8-1.52-3.8-1.52-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.16 1.71 1.16 1 .71 2.62.51 3.26.39.1-.3.39-.51.71-.63-2.5-.28-5.12-1.25-5.12-5.58 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.42.11-2.96 0 0 .95-.31 3.12 1.16.9-.25 1.86-.38 2.82-.38.96 0 1.92.13 2.82.38 2.17-1.47 3.12-1.16 3.12-1.16.61 1.54.23 2.68.11 2.96.72.79 1.16 1.8 1.16 3.02 0 4.34-2.63 5.3-5.12 5.58.4.35.75 1.03.75 2.08 0 1.5-.01 2.71-.01 3.08 0 .31.21.65.78.54 4.47-1.48 7.69-5.69 7.69-10.65C23.25 5.48 18.27.5 12 .5z" />
-                                        </svg>
-                                        GitHub
-                                    </a>
-                                    <a href="https://linkedin.com/in/saadat-ali-493388370" aria-label="LinkedIn" class="social-link-large">
-                                        <svg viewBox="0 0 24 24" fill="currentColor">
-                                            <path
-                                                d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.25 8.25h4.5V24h-4.5V8.25zM9.75 8.25h4.32v2.14h.06c.6-1.13 2.06-2.32 4.24-2.32 4.54 0 5.38 2.99 5.38 6.88V24h-4.5v-7.5c0-1.79-.03-4.09-2.49-4.09-2.49 0-2.87 1.94-2.87 3.97V24h-4.5V8.25z" />
-                                        </svg>
-                                        LinkedIn
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" />
+                                    </svg>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Phone</span>
+                                    <a href="tel:+923171277397" class="contact-value">
+                                        +92 317 1277397
                                     </a>
                                 </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <svg fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+                                    </svg>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="contact-label">Location</span>
+                                    <span class="contact-value">Islamabad, Pakistan</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact-social">
+                            <p class="contact-social-label">Follow me on:</p>
+                            <div class="social-links-large">
+                                <a href="https://github.com/saadatmughal" aria-label="GitHub" class="social-link-large">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path
+                                            d="M12 .5C5.73.5.75 5.48.75 11.74c0 4.96 3.22 9.17 7.69 10.65.56.1.77-.24.77-.54 0-.27-.01-1-.01-1.95-3.13.68-3.8-1.52-3.8-1.52-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.16 1.71 1.16 1 .71 2.62.51 3.26.39.1-.3.39-.51.71-.63-2.5-.28-5.12-1.25-5.12-5.58 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.42.11-2.96 0 0 .95-.31 3.12 1.16.9-.25 1.86-.38 2.82-.38.96 0 1.92.13 2.82.38 2.17-1.47 3.12-1.16 3.12-1.16.61 1.54.23 2.68.11 2.96.72.79 1.16 1.8 1.16 3.02 0 4.34-2.63 5.3-5.12 5.58.4.35.75 1.03.75 2.08 0 1.5-.01 2.71-.01 3.08 0 .31.21.65.78.54 4.47-1.48 7.69-5.69 7.69-10.65C23.25 5.48 18.27.5 12 .5z" />
+                                    </svg>
+                                    GitHub
+                                </a>
+                                <a href="https://linkedin.com/in/saadat-ali-493388370" aria-label="LinkedIn" class="social-link-large">
+                                    <svg viewBox="0 0 24 24" fill="currentColor">
+                                        <path
+                                            d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.25 8.25h4.5V24h-4.5V8.25zM9.75 8.25h4.32v2.14h.06c.6-1.13 2.06-2.32 4.24-2.32 4.54 0 5.38 2.99 5.38 6.88V24h-4.5v-7.5c0-1.79-.03-4.09-2.49-4.09-2.49 0-2.87 1.94-2.87 3.97V24h-4.5V8.25z" />
+                                    </svg>
+                                    LinkedIn
+                                </a>
                             </div>
                         </div>
                     </div>
@@ -749,7 +763,7 @@
                                         d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.25 8.25h4.5V24h-4.5V8.25zM9.75 8.25h4.32v2.14h.06c.6-1.13 2.06-2.32 4.24-2.32 4.54 0 5.38 2.99 5.38 6.88V24h-4.5v-7.5c0-1.79-.03-4.09-2.49-4.09-2.49 0-2.87 1.94-2.87 3.97V24h-4.5V8.25z" />
                                 </svg>
                             </a>
-                            <a href="mailto:saadatali@7232gmail.com" aria-label="Email" class="footer-social-link">
+                            <a href="mailto:saadatali7232@gmail.com" aria-label="Email" class="footer-social-link">
                                 <svg viewBox="0 0 24 24" fill="currentColor">
                                     <path
                                         d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />

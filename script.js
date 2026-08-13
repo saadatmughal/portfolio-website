@@ -73,7 +73,7 @@ function initAnimations() {
 }
 
 function animateOnScroll() {
-  const elements = document.querySelectorAll('.education-card, .project-card, .cert-card, .interest-card, .about-card, .skill-category');
+  const elements = document.querySelectorAll('.education-card, .project-card, .cert-card, .interest-card, .about-mini-card, .skill-category');
   
   elements.forEach(element => {
     const elementTop = element.getBoundingClientRect().top;

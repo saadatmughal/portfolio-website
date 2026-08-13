@@ -15,43 +15,57 @@ document.addEventListener('DOMContentLoaded', function() {
   initScrollToTop();
   initAnimations();
   updateYear();
-  initTypingEffect();
 });
 
 // ==========================================
-// Sidebar Toggle (mobile off-canvas)
+// Mobile Menu Toggle
 // ==========================================
 function initMobileMenu() {
-  const toggle = document.getElementById('sidebar-toggle');
-  const sidebar = document.querySelector('.sidebar');
-  const backdrop = document.getElementById('sidebar-backdrop');
-  const links = document.querySelectorAll('.sidebar-nav-link');
+  const toggle = document.getElementById('nav-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const mobileLinks = document.querySelectorAll('.mobile-link');
 
-  if (!toggle || !sidebar || !backdrop) return;
+  if (!toggle || !mobileMenu) return;
 
-  function openSidebar() {
-    sidebar.classList.add('open');
-    backdrop.classList.add('open');
-    toggle.setAttribute('aria-expanded', 'true');
-    document.body.classList.add('sidebar-locked');
-  }
-
-  function closeSidebar() {
-    sidebar.classList.remove('open');
-    backdrop.classList.remove('open');
+  function closeMenu() {
+    mobileMenu.classList.remove('active');
+    mobileMenu.setAttribute('aria-hidden', 'true');
     toggle.setAttribute('aria-expanded', 'false');
-    document.body.classList.remove('sidebar-locked');
+    const lines = toggle.querySelectorAll('.nav-toggle-line');
+    lines[0].style.transform = 'none';
+    lines[1].style.opacity = '1';
+    lines[2].style.transform = 'none';
   }
 
   toggle.addEventListener('click', function() {
-    const isOpen = sidebar.classList.contains('open');
-    isOpen ? closeSidebar() : openSidebar();
+    const isExpanded = this.getAttribute('aria-expanded') === 'true';
+
+    this.setAttribute('aria-expanded', !isExpanded);
+    mobileMenu.classList.toggle('active');
+    mobileMenu.setAttribute('aria-hidden', isExpanded);
+
+    const lines = this.querySelectorAll('.nav-toggle-line');
+    if (!isExpanded) {
+      lines[0].style.transform = 'rotate(45deg) translateY(7px)';
+      lines[1].style.opacity = '0';
+      lines[2].style.transform = 'rotate(-45deg) translateY(-7px)';
+    } else {
+      lines[0].style.transform = 'none';
+      lines[1].style.opacity = '1';
+      lines[2].style.transform = 'none';
+    }
   });
 
-  backdrop.addEventListener('click', closeSidebar);
+  mobileLinks.forEach(link => {
+    link.addEventListener('click', closeMenu);
+  });
 
-  links.forEach(function(link) {
-    link.addEventListener('click', closeSidebar);
+  document.addEventListener('click', function(event) {
+    if (!toggle.contains(event.target) && !mobileMenu.contains(event.target)) {
+      if (mobileMenu.classList.contains('active')) {
+        closeMenu();
+      }
+    }
   });
 }
 
@@ -166,45 +180,11 @@ function updateYear() {
 }
 
 // ==========================================
-// Typing Effect for Hero Role
-// ==========================================
-function initTypingEffect() {
-  const el = document.getElementById('hero-role');
-  if (!el) return;
-
-  const roles = ['Software Engineer', 'Front-End Developer'];
-  let roleIndex = 0;
-  let charIndex = 0;
-  let isDeleting = false;
-
-  function tick() {
-    const currentRole = roles[roleIndex];
-    charIndex = isDeleting ? charIndex - 1 : charIndex + 1;
-    el.textContent = currentRole.substring(0, charIndex);
-
-    let delay = isDeleting ? 50 : 100;
-
-    if (!isDeleting && charIndex === currentRole.length) {
-      isDeleting = true;
-      delay = 2000;
-    } else if (isDeleting && charIndex === 0) {
-      isDeleting = false;
-      roleIndex = (roleIndex + 1) % roles.length;
-      delay = 400;
-    }
-
-    setTimeout(tick, delay);
-  }
-
-  tick();
-}
-
-// ==========================================
 // Active Navigation Link Highlighting
 // ==========================================
 function initActiveNavigation() {
   const sections = document.querySelectorAll('section[id]');
-  const navLinks = document.querySelectorAll('.sidebar-nav-link');
+  const navLinks = document.querySelectorAll('.nav-link, .mobile-link');
 
   window.addEventListener('scroll', () => {
     let current = '';

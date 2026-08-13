@@ -905,8 +905,9 @@ ul {
 }
 
 .sidebar-nav-icon {
-  font-size: 1.1rem;
-  line-height: 1;
+  width: 1.25rem;
+  height: 1.25rem;
+  flex-shrink: 0;
 }
 
 .sidebar-nav-link:hover,
@@ -1176,7 +1177,7 @@ ul {
   padding: 0.875rem 1.75rem;
   font-size: 1rem;
   font-weight: 600;
-  border-radius: 0.75rem;
+  border-radius: 999px;
   transition: all 0.3s ease;
   cursor: pointer;
   border: none;
@@ -1273,7 +1274,7 @@ ul {
   transform: translateY(-2px);
 }
 
-/* Hero Image / Profile Card */
+/* Hero Image */
 .hero-image-wrapper {
   display: flex;
   justify-content: center;
@@ -1286,42 +1287,30 @@ ul {
   }
 }
 
-.profile-card {
-  width: 100%;
-  max-width: 400px;
-  background-color: var(--surface-color);
-  border-radius: 1.5rem;
-  padding: 2rem;
-  box-shadow: var(--shadow-xl);
-  text-align: center;
-  position: relative;
-  border: 1px solid var(--border-color);
-}
-
 .hero-photo-blob {
   position: relative;
-  width: 260px;
-  height: 260px;
-  margin: 0 auto;
-  display: flex;
-  align-items: center;
-  justify-content: center;
+  width: 320px;
+  height: 380px;
+  max-width: 100%;
 }
 
 .hero-photo-blob::before {
   content: "";
   position: absolute;
-  inset: -20px;
-  background: linear-gradient(135deg, var(--accent-highlight), var(--accent-highlight-light));
-  border-radius: 42% 58% 65% 35% / 45% 45% 55% 55%;
-  opacity: 0.35;
+  top: -2.5rem;
+  right: -2.5rem;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: color-mix(in srgb, var(--accent-highlight), transparent 75%);
+  filter: blur(10px);
   z-index: 0;
   animation: blobMove 8s ease-in-out infinite;
 }
 
 @keyframes blobMove {
-  0%, 100% { border-radius: 42% 58% 65% 35% / 45% 45% 55% 55%; }
-  50% { border-radius: 58% 42% 35% 65% / 55% 55% 45% 45%; }
+  0%, 100% { transform: translate(0, 0) scale(1); }
+  50% { transform: translate(-10px, 10px) scale(1.05); }
 }
 
 .profile-image {
@@ -1329,43 +1318,40 @@ ul {
   z-index: 1;
   width: 100%;
   height: 100%;
-  border-radius: 50%;
+  border-radius: 1.5rem;
   object-fit: cover;
-  border: 4px solid var(--surface-color);
+  box-shadow: var(--shadow-xl);
 }
 
 .hero-role {
   color: var(--accent-highlight);
 }
 
-.profile-name {
-  font-size: 1.5rem;
-  font-weight: 700;
-  color: var(--heading-color);
-  margin-bottom: 0.5rem;
-}
-
-.profile-title {
-  font-size: 1rem;
-  color: var(--text-muted);
-  margin-bottom: 1.5rem;
-}
-
-/* Profile Stats */
+/* Hero Stats */
 .profile-stats {
   display: flex;
-  justify-content: space-around;
   align-items: center;
-  padding: 1.5rem 0;
-  margin-bottom: 1.5rem;
-  border-top: 1px solid var(--border-color);
-  border-bottom: 1px solid var(--border-color);
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  justify-content: center;
+}
+
+@media (min-width: 768px) {
+  .profile-stats {
+    justify-content: flex-start;
+  }
 }
 
 .stat-item {
   display: flex;
   flex-direction: column;
   align-items: center;
+}
+
+@media (min-width: 768px) {
+  .stat-item {
+    align-items: flex-start;
+  }
 }
 
 .stat-value {
@@ -1387,10 +1373,17 @@ ul {
 }
 
 /* Social Links */
-.social-links {
+.hero-social {
   display: flex;
   gap: 0.75rem;
   justify-content: center;
+  margin-bottom: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .hero-social {
+    justify-content: flex-start;
+  }
 }
 
 .social-link {

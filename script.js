@@ -23,92 +23,50 @@ document.addEventListener('DOMContentLoaded', function() {
 // Mobile Menu Toggle
 // ==========================================
 function initMobileMenu() {
-  const menuToggle = document.getElementById('menu-toggle');
-  const mobileMenu = document.getElementById('mobile-menu');
-  const mobileLinks = document.querySelectorAll('.mobile-link');
+  const toggle = document.getElementById('sidebar-toggle');
+  const sidebar = document.querySelector('.sidebar');
+  const backdrop = document.getElementById('sidebar-backdrop');
+  const links = document.querySelectorAll('.sidebar-nav-link');
 
-  if (menuToggle && mobileMenu) {
-    menuToggle.addEventListener('click', function() {
-      const isExpanded = this.getAttribute('aria-expanded') === 'true';
-      
-      // Toggle menu
-      this.setAttribute('aria-expanded', !isExpanded);
-      mobileMenu.classList.toggle('active');
-      mobileMenu.setAttribute('aria-hidden', isExpanded);
-      
-      // Animate hamburger
-      const lines = this.querySelectorAll('.hamburger-line');
-      if (!isExpanded) {
-        lines[0].style.transform = 'rotate(45deg) translateY(10px)';
-        lines[1].style.opacity = '0';
-        lines[2].style.transform = 'rotate(-45deg) translateY(-10px)';
-      } else {
-        lines[0].style.transform = 'none';
-        lines[1].style.opacity = '1';
-        lines[2].style.transform = 'none';
-      }
-    });
+  if (!toggle || !sidebar || !backdrop) return;
 
-    // Close menu when clicking on a link
-    mobileLinks.forEach(link => {
-      link.addEventListener('click', function() {
-        mobileMenu.classList.remove('active');
-        mobileMenu.setAttribute('aria-hidden', 'true');
-        menuToggle.setAttribute('aria-expanded', 'false');
-        
-        // Reset hamburger
-        const lines = menuToggle.querySelectorAll('.hamburger-line');
-        lines[0].style.transform = 'none';
-        lines[1].style.opacity = '1';
-        lines[2].style.transform = 'none';
-      });
-    });
-
-    // Close menu when clicking outside
-    document.addEventListener('click', function(event) {
-      if (!menuToggle.contains(event.target) && !mobileMenu.contains(event.target)) {
-        if (mobileMenu.classList.contains('active')) {
-          mobileMenu.classList.remove('active');
-          mobileMenu.setAttribute('aria-hidden', 'true');
-          menuToggle.setAttribute('aria-expanded', 'false');
-          
-          // Reset hamburger
-          const lines = menuToggle.querySelectorAll('.hamburger-line');
-          lines[0].style.transform = 'none';
-          lines[1].style.opacity = '1';
-          lines[2].style.transform = 'none';
-        }
-      }
-    });
+  function openSidebar() {
+    sidebar.classList.add('open');
+    backdrop.classList.add('open');
+    toggle.setAttribute('aria-expanded', 'true');
+    document.body.classList.add('sidebar-locked');
   }
+
+  function closeSidebar() {
+    sidebar.classList.remove('open');
+    backdrop.classList.remove('open');
+    toggle.setAttribute('aria-expanded', 'false');
+    document.body.classList.remove('sidebar-locked');
+  }
+
+  toggle.addEventListener('click', function() {
+    const isOpen = sidebar.classList.contains('open');
+    isOpen ? closeSidebar() : openSidebar();
+  });
+
+  backdrop.addEventListener('click', closeSidebar);
+
+  links.forEach(function(link) {
+    link.addEventListener('click', closeSidebar);
+  });
 }
 
 // ==========================================
 // Scroll Effects (Header & Animations)
 // ==========================================
 function initScrollEffects() {
-  const header = document.querySelector('.header');
   let lastScroll = 0;
 
   window.addEventListener('scroll', function() {
     const currentScroll = window.pageYOffset;
 
-    // Add shadow to header when scrolled
-    if (currentScroll > 50) {
-      header.classList.add('scrolled');
-    } else {
-      header.classList.remove('scrolled');
-    }
-
-    // Hide/show header on scroll (optional)
-    // Uncomment if you want auto-hiding header
-    /*
-    if (currentScroll > lastScroll && currentScroll > 100) {
-      header.style.transform = 'translateY(-100%)';
-    } else {
-      header.style.transform = 'translateY(0)';
-    }
-    */
+    // NOTE: the layout uses a fixed left sidebar (not a top header bar),
+    // so there is no "scrolled" visual state to toggle here anymore.
 
     lastScroll = currentScroll;
 
@@ -171,7 +129,7 @@ function initSmoothScrolling() {
       if (target) {
         e.preventDefault();
         
-        const headerHeight = document.querySelector('.header').offsetHeight;
+        const headerHeight = 0;
         const targetPosition = target.offsetTop - headerHeight - 20;
         
         window.scrollTo({
@@ -398,50 +356,34 @@ function updateYear() {
 // Typing Effect for Hero Title (Optional)
 // ==========================================
 function initTypingEffect() {
-  const typingElement = document.querySelector('.hero-subtitle');
-  
-  if (typingElement) {
-    const text = typingElement.textContent;
-    const roles = [
-      'Software Engineer & Front-End Developer',
-      'Web Developer & Problem Solver',
-      'UI/UX Enthusiast & Coder',
-      'Software Engineer & Front-End Developer'
-    ];
-    
-    let roleIndex = 0;
-    let charIndex = 0;
-    let isDeleting = false;
-    let currentRole = roles[roleIndex];
+  const el = document.getElementById('hero-role');
+  if (!el) return;
 
-    function type() {
-      if (isDeleting) {
-        typingElement.textContent = currentRole.substring(0, charIndex - 1);
-        charIndex--;
-      } else {
-        typingElement.textContent = currentRole.substring(0, charIndex + 1);
-        charIndex++;
-      }
+  const roles = ['Junior SQA Engineer', 'Manual Tester', 'API Tester'];
+  let roleIndex = 0;
+  let charIndex = 0;
+  let isDeleting = false;
 
-      let typeSpeed = isDeleting ? 50 : 100;
+  function tick() {
+    const currentRole = roles[roleIndex];
+    charIndex = isDeleting ? charIndex - 1 : charIndex + 1;
+    el.textContent = currentRole.substring(0, charIndex);
 
-      if (!isDeleting && charIndex === currentRole.length) {
-        typeSpeed = 2000; // Pause at end
-        isDeleting = true;
-      } else if (isDeleting && charIndex === 0) {
-        isDeleting = false;
-        roleIndex = (roleIndex + 1) % roles.length;
-        currentRole = roles[roleIndex];
-        typeSpeed = 500; // Pause before typing next role
-      }
+    let delay = isDeleting ? 50 : 100;
 
-      // Uncomment to enable typing effect
-      // setTimeout(type, typeSpeed);
+    if (!isDeleting && charIndex === currentRole.length) {
+      isDeleting = true;
+      delay = 2000;
+    } else if (isDeleting && charIndex === 0) {
+      isDeleting = false;
+      roleIndex = (roleIndex + 1) % roles.length;
+      delay = 400;
     }
 
-    // Uncomment to start typing effect
-    // type();
+    setTimeout(tick, delay);
   }
+
+  tick();
 }
 
 // ==========================================
@@ -518,7 +460,7 @@ function createParticles() {
 // ==========================================
 function initActiveNavigation() {
   const sections = document.querySelectorAll('section[id]');
-  const navLinks = document.querySelectorAll('.nav-link, .mobile-link');
+  const navLinks = document.querySelectorAll('.sidebar-nav-link');
 
   window.addEventListener('scroll', () => {
     let current = '';
@@ -550,15 +492,9 @@ initActiveNavigation();
 // ==========================================
 const activeNavStyle = document.createElement('style');
 activeNavStyle.textContent = `
-  .nav-link.active {
-    color: var(--primary);
-  }
-  .nav-link.active::after {
-    width: 100%;
-  }
-  .mobile-link.active {
-    color: var(--primary);
-    font-weight: 600;
+  .sidebar-nav-link.active {
+    color: var(--default-color);
+    background-color: color-mix(in srgb, var(--accent-highlight), transparent 85%);
   }
 `;
 document.head.appendChild(activeNavStyle);
@@ -608,8 +544,8 @@ window.addEventListener('scroll', debouncedAnimateOnScroll);
 // ==========================================
 // Console Welcome Message
 // ==========================================
-console.log('%c👋 Welcome to Saadat Ali\'s Portfolio!', 'color: #6366f1; font-size: 20px; font-weight: bold;');
-console.log('%c🚀 Built with HTML, CSS, and JavaScript', 'color: #ec4899; font-size: 14px;');
+console.log('%c👋 Welcome to Saadat Ali\'s Portfolio!', 'color: #22d3ee; font-size: 20px; font-weight: bold;');
+console.log('%c🚀 Built with HTML, CSS, and JavaScript', 'color: #22d3ee; font-size: 14px;');
 console.log('%c💼 Interested in working together? Contact me!', 'color: #10b981; font-size: 14px;');
 
 // ==========================================

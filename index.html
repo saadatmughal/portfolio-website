@@ -5,13 +5,13 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description"
-        content="Saadat Ali - Software Engineer Portfolio showcasing skills, projects, education, and experience in web development and software engineering." />
-    <title>Saadat Ali | Software Engineer Portfolio</title>
+        content="Saadat Ali - Junior SQA Engineer portfolio showcasing testing expertise, QA projects, education, and certifications." />
+    <title>Saadat Ali | Junior SQA Engineer Portfolio</title>
 
     <!-- Google Font: Inter -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&family=Ubuntu:wght@400;500;700&family=Nunito:wght@400;600;700&display=swap"
         rel="stylesheet" />
 
     <!-- External CSS -->
@@ -22,62 +22,67 @@
 </head>
 
 <body class="scroll-smooth">
-    <!-- ===== Header & Navbar ===== -->
-    <header class="header" aria-label="Main navigation">
-        <nav class="nav-container" role="navigation">
-            <a href="#home" class="logo-link" aria-label="Home">
-                <img src="profileSA.svg" alt="logo" class="logo-img" />
-                <span class="logo-text">Saadat Ali</span>
+    <!-- ===== Sidebar Navigation ===== -->
+    <aside class="sidebar" id="main-sidebar" aria-label="Main navigation">
+        <div class="sidebar-inner">
+            <a href="#home" class="sidebar-logo" aria-label="Home">
+                <img src="profileSA.svg" alt="logo" class="sidebar-logo-img" />
+                <span class="sidebar-logo-text">Saadat Ali</span>
             </a>
 
-            <!-- Desktop Menu -->
-            <ul class="nav-menu desktop-menu" role="menubar">
-                <li role="none">
-                    <a role="menuitem" href="#home" class="nav-link">Home</a>
-                </li>
-                <li role="none">
-                    <a role="menuitem" href="#about" class="nav-link">About</a>
-                </li>
-                <li role="none">
-                    <a role="menuitem" href="#education" class="nav-link">Education</a>
-                </li>
-                <li role="none">
-                    <a role="menuitem" href="#skills" class="nav-link">Skills</a>
-                </li>
-                <li role="none">
-                    <a role="menuitem" href="#projects" class="nav-link">Projects</a>
-                </li>
-                <li role="none">
-                    <a role="menuitem" href="#certifications" class="nav-link">Certifications</a>
-                </li>
-                <li role="none">
-                    <a role="menuitem" href="#contact" class="nav-link">Contact</a>
-                </li>
-            </ul>
+            <nav class="sidebar-nav" role="navigation">
+                <ul class="sidebar-nav-list" role="menubar">
+                    <li role="none"><a role="menuitem" href="#home" class="sidebar-nav-link">
+                        <svg class="sidebar-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 11.5l9-7 9 7M5 10v9a1 1 0 001 1h4v-6h4v6h4a1 1 0 001-1v-9" /></svg>
+                        Home</a></li>
+                    <li role="none"><a role="menuitem" href="#about" class="sidebar-nav-link">
+                        <svg class="sidebar-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="7.5" r="3.5" stroke-width="1.8" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M4.5 20c0-4 3.5-6.5 7.5-6.5s7.5 2.5 7.5 6.5" /></svg>
+                        About</a></li>
+                    <li role="none"><a role="menuitem" href="#education" class="sidebar-nav-link">
+                        <svg class="sidebar-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 14.5l8.5-4.5-8.5-4.5-8.5 4.5 8.5 4.5z" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M6.5 12v4.5c2.5 2.5 8.5 2.5 11 0V12" /></svg>
+                        Education</a></li>
+                    <li role="none"><a role="menuitem" href="#experience" class="sidebar-nav-link">
+                        <svg class="sidebar-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="7.5" width="18" height="12" rx="2" stroke-width="1.8" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8.5 7.5v-2a1.5 1.5 0 011.5-1.5h4a1.5 1.5 0 011.5 1.5v2" /></svg>
+                        Experience</a></li>
+                    <li role="none"><a role="menuitem" href="#skills" class="sidebar-nav-link">
+                        <svg class="sidebar-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M14.5 6.5a1 1 0 000 1.4l1.6 1.6a1 1 0 001.4 0l2.77-2.77a5 5 0 01-6.6 6.6l-6.2 6.2a1.77 1.77 0 01-2.5-2.5l6.2-6.2a5 5 0 016.6-6.6l-2.77 2.77" /></svg>
+                        Skills</a></li>
+                    <li role="none"><a role="menuitem" href="#projects" class="sidebar-nav-link">
+                        <svg class="sidebar-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3.5 8a2 2 0 012-2h3.5l1.5 2h6.5a2 2 0 012 2v7.5a2 2 0 01-2 2h-11a2 2 0 01-2-2V8z" /></svg>
+                        Projects</a></li>
+                    <li role="none"><a role="menuitem" href="#certifications" class="sidebar-nav-link">
+                        <svg class="sidebar-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><circle cx="12" cy="8.5" r="4.5" stroke-width="1.8" /><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M8.7 12.5L7 21l5-3 5 3-1.7-8.5" /></svg>
+                        Certifications</a></li>
+                    <li role="none"><a role="menuitem" href="#interests" class="sidebar-nav-link">
+                        <svg class="sidebar-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M12 17.3l-5.9 3.1 1.1-6.6L2.5 9.2l6.65-.97L12 2.2l2.85 6.03 6.65.97-4.7 4.6 1.1 6.6z" /></svg>
+                        Interests</a></li>
+                    <li role="none"><a role="menuitem" href="#contact" class="sidebar-nav-link">
+                        <svg class="sidebar-nav-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" /></svg>
+                        Contact</a></li>
+                </ul>
+            </nav>
 
-            <!-- Mobile Hamburger -->
-            <button id="menu-toggle" aria-expanded="false" class="hamburger" aria-label="Toggle navigation menu">
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-                <span class="hamburger-line"></span>
-            </button>
-        </nav>
-
-        <!-- Mobile Menu -->
-        <div id="mobile-menu" class="mobile-menu" aria-hidden="true">
-            <ul class="mobile-menu-list">
-                <li><a href="#home" class="mobile-link">Home</a></li>
-                <li><a href="#about" class="mobile-link">About</a></li>
-                <li><a href="#education" class="mobile-link">Education</a></li>
-                <li><a href="#skills" class="mobile-link">Skills</a></li>
-                <li><a href="#projects" class="mobile-link">Projects</a></li>
-                <li>
-                    <a href="#certifications" class="mobile-link">Certifications</a>
-                </li>
-                <li><a href="#contact" class="mobile-link">Contact</a></li>
-            </ul>
+            <div class="sidebar-socials">
+                <a href="https://github.com/saadatmughal" target="_blank" aria-label="GitHub" class="sidebar-social-link">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.75 5.48.75 11.74c0 4.96 3.22 9.17 7.69 10.65.56.1.77-.24.77-.54 0-.27-.01-1-.01-1.95-3.13.68-3.8-1.52-3.8-1.52-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.16 1.71 1.16 1 .71 2.62.51 3.26.39.1-.3.39-.51.71-.63-2.5-.28-5.12-1.25-5.12-5.58 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.42.11-2.96 0 0 .95-.31 3.12 1.16.9-.25 1.86-.38 2.82-.38.96 0 1.92.13 2.82.38 2.17-1.47 3.12-1.16 3.12-1.16.61 1.54.23 2.68.11 2.96.72.79 1.16 1.8 1.16 3.02 0 4.34-2.63 5.3-5.12 5.58.4.35.75 1.03.75 2.08 0 1.5-.01 2.71-.01 3.08 0 .31.21.65.78.54 4.47-1.48 7.69-5.69 7.69-10.65C23.25 5.48 18.27.5 12 .5z" /></svg>
+                </a>
+                <a href="https://linkedin.com/in/saadat-ali-493388370" target="_blank" aria-label="LinkedIn" class="sidebar-social-link">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.25 8.25h4.5V24h-4.5V8.25zM9.75 8.25h4.32v2.14h.06c.6-1.13 2.06-2.32 4.24-2.32 4.54 0 5.38 2.99 5.38 6.88V24h-4.5v-7.5c0-1.79-.03-4.09-2.49-4.09-2.49 0-2.87 1.94-2.87 3.97V24h-4.5V8.25z" /></svg>
+                </a>
+                <a href="mailto:saadatali7232@gmail.com" target="_blank" aria-label="Email" class="sidebar-social-link">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" /></svg>
+                </a>
+            </div>
         </div>
-    </header>
+    </aside>
+
+    <button id="sidebar-toggle" class="sidebar-toggle" aria-expanded="false" aria-controls="main-sidebar" aria-label="Toggle navigation menu">
+        <span class="sidebar-toggle-line"></span>
+        <span class="sidebar-toggle-line"></span>
+        <span class="sidebar-toggle-line"></span>
+    </button>
+
+    <div id="sidebar-backdrop" class="sidebar-backdrop"></div>
 
     <!-- ===== Main Content ===== -->
     <main class="main-content">
@@ -96,14 +101,11 @@
                     </h1>
 
                     <h2 class="hero-subtitle">
-                        Software Engineer & Front-End Developer
+                        I'm a <span class="hero-role" id="hero-role">Junior SQA Engineer</span>
                     </h2>
 
                     <p class="hero-description">
-                        A passionate Software Engineering graduate with expertise in
-                        building user-focused web applications. I specialize in creating
-                        clean, accessible interfaces and turning design concepts into
-                        performant, production-ready code.
+                        Software Engineering graduate with hands-on experience in Manual Testing, API Testing, Requirement Analysis, Test Case Design, Bug Reporting, and Defect Lifecycle. Currently working as a Junior QA Engineer with practical experience in live and demo projects.
                     </p>
 
                     <div class="hero-buttons">
@@ -130,6 +132,47 @@
                         </a>
                     </div>
 
+                    <div class="hero-social">
+                        <a href="https://github.com/saadatmughal" target="_blank" aria-label="GitHub"
+                            class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 .5C5.73.5.75 5.48.75 11.74c0 4.96 3.22 9.17 7.69 10.65.56.1.77-.24.77-.54 0-.27-.01-1-.01-1.95-3.13.68-3.8-1.52-3.8-1.52-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.16 1.71 1.16 1 .71 2.62.51 3.26.39.1-.3.39-.51.71-.63-2.5-.28-5.12-1.25-5.12-5.58 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.42.11-2.96 0 0 .95-.31 3.12 1.16.9-.25 1.86-.38 2.82-.38.96 0 1.92.13 2.82.38 2.17-1.47 3.12-1.16 3.12-1.16.61 1.54.23 2.68.11 2.96.72.79 1.16 1.8 1.16 3.02 0 4.34-2.63 5.3-5.12 5.58.4.35.75 1.03.75 2.08 0 1.5-.01 2.71-.01 3.08 0 .31.21.65.78.54 4.47-1.48 7.69-5.69 7.69-10.65C23.25 5.48 18.27.5 12 .5z" />
+                            </svg>
+                        </a>
+                        <a href="https://linkedin.com/in/saadat-ali-493388370" target="_blank" aria-label="LinkedIn"
+                            class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.25 8.25h4.5V24h-4.5V8.25zM9.75 8.25h4.32v2.14h.06c.6-1.13 2.06-2.32 4.24-2.32 4.54 0 5.38 2.99 5.38 6.88V24h-4.5v-7.5c0-1.79-.03-4.09-2.49-4.09-2.49 0-2.87 1.94-2.87 3.97V24h-4.5V8.25z" />
+                            </svg>
+                        </a>
+                        <a href="mailto:saadatali7232@gmail.com" target="_blank" aria-label="Email"
+                            class="social-link">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
+                            </svg>
+                        </a>
+                    </div>
+
+                    <div class="profile-stats">
+                        <div class="stat-item">
+                            <span class="stat-value">4+</span>
+                            <span class="stat-label">Years Learning</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-value">10+</span>
+                            <span class="stat-label">Projects</span>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <span class="stat-value">15+</span>
+                            <span class="stat-label">Skills</span>
+                        </div>
+                    </div>
+
                     <div class="tech-stack">
                         <span class="tech-label">Tech Stack:</span>
                         <div class="tech-icons">
@@ -143,57 +186,10 @@
                     </div>
                 </div>
 
-                <!-- Right: Profile card -->
+                <!-- Right: Profile photo -->
                 <div class="hero-image-wrapper">
-                    <div class="profile-card">
-                        <div class="profile-image-container">
-                            <img src="profileSA.svg" alt="Saadat Ali" class="profile-image" />
-                            <div class="profile-ring"></div>
-                        </div>
-
-                        <h3 class="profile-name">Saadat Ali</h3>
-                        <p class="profile-title">Software Engineer</p>
-
-                        <div class="profile-stats">
-                            <div class="stat-item">
-                                <span class="stat-value">4+</span>
-                                <span class="stat-label">Years Learning</span>
-                            </div>
-                            <div class="stat-divider"></div>
-                            <div class="stat-item">
-                                <span class="stat-value">10+</span>
-                                <span class="stat-label">Projects</span>
-                            </div>
-                            <div class="stat-divider"></div>
-                            <div class="stat-item">
-                                <span class="stat-value">15+</span>
-                                <span class="stat-label">Skills</span>
-                            </div>
-                        </div>
-
-                        <div class="social-links">
-                            <a href="https://github.com/saadatmughal" target="_blank" aria-label="GitHub"
-                                class="social-link">
-                                <svg viewBox="0 0 24 24" fill="currentColor">
-                                    <path
-                                        d="M12 .5C5.73.5.75 5.48.75 11.74c0 4.96 3.22 9.17 7.69 10.65.56.1.77-.24.77-.54 0-.27-.01-1-.01-1.95-3.13.68-3.8-1.52-3.8-1.52-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.12.08 1.71 1.16 1.71 1.16 1 .71 2.62.51 3.26.39.1-.3.39-.51.71-.63-2.5-.28-5.12-1.25-5.12-5.58 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.42.11-2.96 0 0 .95-.31 3.12 1.16.9-.25 1.86-.38 2.82-.38.96 0 1.92.13 2.82.38 2.17-1.47 3.12-1.16 3.12-1.16.61 1.54.23 2.68.11 2.96.72.79 1.16 1.8 1.16 3.02 0 4.34-2.63 5.3-5.12 5.58.4.35.75 1.03.75 2.08 0 1.5-.01 2.71-.01 3.08 0 .31.21.65.78.54 4.47-1.48 7.69-5.69 7.69-10.65C23.25 5.48 18.27.5 12 .5z" />
-                                </svg>
-                            </a>
-                            <a href="https://linkedin.com/in/saadat-ali-493388370" target="_blank" aria-label="LinkedIn"
-                                class="social-link">
-                                <svg viewBox="0 0 24 24" fill="currentColor">
-                                    <path
-                                        d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.25 8.25h4.5V24h-4.5V8.25zM9.75 8.25h4.32v2.14h.06c.6-1.13 2.06-2.32 4.24-2.32 4.54 0 5.38 2.99 5.38 6.88V24h-4.5v-7.5c0-1.79-.03-4.09-2.49-4.09-2.49 0-2.87 1.94-2.87 3.97V24h-4.5V8.25z" />
-                                </svg>
-                            </a>
-                            <a href="mailto:saadatali@7232gmail.com" target="_blank" aria-label="Email"
-                                class="social-link">
-                                <svg viewBox="0 0 24 24" fill="currentColor">
-                                    <path
-                                        d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />
-                                </svg>
-                            </a>
-                        </div>
+                    <div class="hero-photo-blob">
+                        <img src="profileSA.svg" alt="Saadat Ali" class="profile-image" />
                     </div>
                 </div>
             </div>
@@ -210,25 +206,7 @@
                 <div class="about-content">
                     <div class="about-text">
                         <p class="about-paragraph">
-                            I am a Software Engineering graduate from NUML (National
-                            University of Modern Languages) with a solid foundation in
-                            software development, testing, and web technologies. Throughout
-                            my academic journey, I have developed a comprehensive skill set
-                            that aligns with modern industry standards.
-                        </p>
-                        <p class="about-paragraph">
-                            My passion lies in creating intuitive, user-focused web
-                            applications that solve real-world problems. I believe in
-                            writing clean, maintainable code and following best practices in
-                            software development. I'm constantly learning new technologies
-                            and methodologies to stay current in this ever-evolving field.
-                        </p>
-                        <p class="about-paragraph">
-                            I am currently seeking opportunities in the software field where
-                            I can contribute effectively to meaningful projects while
-                            continuing to grow professionally. I'm particularly interested
-                            in front-end development, web engineering, and creating
-                            exceptional user experiences.
+                            Software Engineering graduate with hands-on experience in Manual Testing, API Testing, Requirement Analysis, Test Case Design, Bug Reporting, and Defect Lifecycle. Currently working as a Junior QA Engineer with practical experience in live and demo projects.
                         </p>
                     </div>
 
@@ -282,22 +260,19 @@
                     <div class="timeline-item">
                         <div class="timeline-dot"></div>
                         <div class="timeline-content">
-                            <span class="timeline-year">2025</span>
+                            <span class="timeline-year">Fall 2021 – Fall 2025</span>
                             <h3 class="timeline-title">
-                                Bachelor of Science (Software Engineering)
+                                Bachelor of Software Engineering
                             </h3>
                             <p class="timeline-institution">
-                                NUML — National University of Modern Languages, Rawalpindi
+                                National University of Modern Languages (NUML)
                             </p>
                             <div class="timeline-details">
-                                <h4 class="details-heading">Major Courses:</h4>
+                                <h4 class="details-heading">Focus Areas:</h4>
                                 <ul class="course-list">
-                                    <li>Requirement Engineering</li>
-                                    <li>Web Engineering</li>
-                                    <li>Object-Oriented Programming</li>
-                                    <li>Software Quality Engineering</li>
-                                    <li>Software Design & Architecture</li>
-                                    <li>Software Construction & Development</li>
+                                    <li>Software Quality Assurance</li>
+                                    <li>Requirement Analysis</li>
+                                    <li>Software Testing & Validation</li>
                                 </ul>
                             </div>
                         </div>
@@ -336,6 +311,29 @@
             </div>
         </section>
 
+        <!-- ===== Professional Experience Section ===== -->
+        <section id="experience" class="experience-section">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-label">Work Experience</span>
+                    <h2 class="section-title">Professional Experience</h2>
+                </div>
+
+                <div class="experience-card">
+                    <h3>Junior QA Engineer</h3>
+                    <span class="experience-date">Mar 2026 – Present</span>
+                    <p class="experience-company">Owasoft Technologies Pvt Ltd</p>
+                    <ul class="experience-list">
+                        <li>Analyze PRD and SRS documents.</li>
+                        <li>Create test scenarios and test cases.</li>
+                        <li>Perform manual, functional, smoke, regression, and API testing.</li>
+                        <li>Report and track defects using Jira.</li>
+                        <li>Collaborate with developers for issue resolution.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
         <!-- ===== Skills Section ===== -->
         <section id="skills" class="skills-section">
             <div class="section-container">
@@ -352,7 +350,47 @@
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                     d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
                             </svg>
-                            <h3 class="category-title">Technical Skills</h3>
+                            <h3 class="category-title">Testing</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Manual Testing</span>
+                            <span class="skill-tag">Functional Testing</span>
+                            <span class="skill-tag">Smoke Testing</span>
+                            <span class="skill-tag">Regression Testing</span>
+                            <span class="skill-tag">API Testing</span>
+                            <span class="skill-tag">Test Cases</span>
+                            <span class="skill-tag">Bug Reporting</span>
+                            <span class="skill-tag">SDLC</span>
+                            <span class="skill-tag">STLC</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools Skills -->
+                    <div class="skill-category">
+                        <div class="category-header">
+                            <svg class="category-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                            <h3 class="category-title">Tools</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Postman</span>
+                            <span class="skill-tag">Jira</span>
+                            <span class="skill-tag">Chrome DevTools</span>
+                            <span class="skill-tag">Google Sheets</span>
+                            <span class="skill-tag">MySQL</span>
+                        </div>
+                    </div>
+
+                    <!-- Technical Skills -->
+                    <div class="skill-category">
+                        <div class="category-header">
+                            <svg class="category-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
+                            </svg>
+                            <h3 class="category-title">Technical</h3>
                         </div>
                         <div class="skill-tags">
                             <span class="skill-tag">HTML</span>
@@ -360,48 +398,6 @@
                             <span class="skill-tag">JavaScript</span>
                             <span class="skill-tag">Python</span>
                             <span class="skill-tag">SQL</span>
-                            <span class="skill-tag">Bootstrap</span>
-                            <span class="skill-tag">PHP</span>
-                            <span class="skill-tag">Flask Framework</span>
-                        </div>
-                    </div>
-
-                    <!-- Development Skills -->
-                    <div class="skill-category">
-                        <div class="category-header">
-                            <svg class="category-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                            </svg>
-                            <h3 class="category-title">Development</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Web Development</span>
-                            <span class="skill-tag">Software Testing</span>
-                            <span class="skill-tag">UI/UX Design</span>
-                            <span class="skill-tag">UML Designing</span>
-                            <span class="skill-tag">Responsive Design</span>
-                            <span class="skill-tag">Version Control</span>
-                        </div>
-                    </div>
-
-                    <!-- Soft Skills -->
-                    <div class="skill-category">
-                        <div class="category-header">
-                            <svg class="category-icon" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z" />
-                            </svg>
-                            <h3 class="category-title">Soft Skills</h3>
-                        </div>
-                        <div class="skill-tags">
-                            <span class="skill-tag">Communication</span>
-                            <span class="skill-tag">Critical Thinking</span>
-                            <span class="skill-tag">Problem Solving</span>
-                            <span class="skill-tag">Collaboration</span>
-                            <span class="skill-tag">Active Learning</span>
-                            <span class="skill-tag">Creativity</span>
-                            <span class="skill-tag">Teamwork</span>
                         </div>
                     </div>
                 </div>
@@ -425,23 +421,19 @@
                                     d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
                             </svg>
                             <div class="project-overlay">
-                                <span class="project-badge">Desktop Application</span>
+                                <span class="project-badge">Live Project</span>
                             </div>
                         </div>
                         <div class="project-content">
-                            <h3 class="project-title">Library Management System</h3>
+                            <h3 class="project-title">Zion Energy Services</h3>
                             <p class="project-description">
-                                A desktop application designed to efficiently manage library
-                                operations. Features include storing book data,
-                                adding/deleting records, search functionality, and generating
-                                reports. Built with a user-friendly interface for librarians.
+                                Workflow validation, UI testing, and bug reporting for a live energy services platform.
                             </p>
                             <div class="project-tech">
-                                <span class="tech-badge">Python</span>
-                                <span class="tech-badge">SQL</span>
-                                <span class="tech-badge">Database Design</span>
+                                <span class="tech-badge">Manual Testing</span>
+                                <span class="tech-badge">UI Testing</span>
+                                <span class="tech-badge">Bug Reporting</span>
                             </div>
-
                         </div>
                     </div>
 
@@ -452,22 +444,19 @@
                                     d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
                             </svg>
                             <div class="project-overlay">
-                                <span class="project-badge">Web Application</span>
+                                <span class="project-badge">Live Project</span>
                             </div>
                         </div>
                         <div class="project-content">
-                            <h3 class="project-title">Youtube Comments Analyzer</h3>
+                            <h3 class="project-title">Biz Booster</h3>
                             <p class="project-description">
-                                AI-powered web tool that analyzes YouTube comments using ML to detect sentiment from
-                                text and emojis, with results visualized through interactive graphs.
+                                Authentication, reservations, loyalty, and support module testing with API verification and defect tracking.
                             </p>
                             <div class="project-tech">
-                                <span class="tech-badge">Python</span>
-                                <span class="tech-badge">Bootstrap</span>
-                                <span class="tech-badge">Flask</span>
-                                <span class="tech-badge">MongoDB</span>
+                                <span class="tech-badge">API Testing</span>
+                                <span class="tech-badge">Authentication</span>
+                                <span class="tech-badge">Reservations</span>
                             </div>
-
                         </div>
                     </div>
 
@@ -478,21 +467,19 @@
                                     d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" />
                             </svg>
                             <div class="project-overlay">
-                                <span class="project-badge">Web Application</span>
+                                <span class="project-badge">Demo Projects</span>
                             </div>
                         </div>
                         <div class="project-content">
-                            <h3 class="project-title">Room Booking System</h3>
+                            <h3 class="project-title">Demo Testing Suite</h3>
                             <p class="project-description">
-                                Full-stack Room Booking solution built with modern web technologies, featuring user
-                                authentication, Room Booking, Admin Controls, and admin dashboard.
+                                Demo projects include OrangeHRM, AutomationExercise.com, Demo Web Shop, and InDrive App.
                             </p>
                             <div class="project-tech">
-                                <span class="tech-badge">Python</span>
-                                <span class="tech-badge">SQL</span>
-                                <span class="tech-badge">Database Design</span>
+                                <span class="tech-badge">Test Case Design</span>
+                                <span class="tech-badge">Manual Testing</span>
+                                <span class="tech-badge">Bug Reporting</span>
                             </div>
-
                         </div>
                     </div>
                 </div>
@@ -516,11 +503,10 @@
                                     d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" />
                             </svg>
                         </div>
-                        <h3 class="cert-title">Introduction to Cyber Security</h3>
-                        <p class="cert-issuer">Great Learning</p>
+                        <h3 class="cert-title">Python Programming</h3>
+                        <p class="cert-issuer">Rhombix Technologies</p>
                         <p class="cert-description">
-                            Comprehensive course covering cybersecurity fundamentals, threat
-                            analysis, and security best practices.
+                            Certification in Python programming fundamentals and automation scripting.
                         </p>
                     </div>
 
@@ -531,11 +517,10 @@
                                     d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4" />
                             </svg>
                         </div>
-                        <h3 class="cert-title">Front End Development Using HTML</h3>
-                        <p class="cert-issuer">Great Learning</p>
+                        <h3 class="cert-title">Software Testing Fundamentals</h3>
+                        <p class="cert-issuer">In Progress</p>
                         <p class="cert-description">
-                            Completed training in HTML5, semantic markup, accessibility
-                            standards, and modern web development practices.
+                            Ongoing certification focused on testing methodologies, QA processes, and defect lifecycle management.
                         </p>
                     </div>
                 </div>
@@ -631,8 +616,8 @@
                                     </div>
                                     <div class="contact-text">
                                         <span class="contact-label">Email</span>
-                                        <a href="mailto:saadatali@7232gmail.com" class="contact-value">
-                                            saadatali@7232gmail.com
+                                        <a href="mailto:saadatali7232@gmail.com" class="contact-value">
+                                            saadatali7232@gmail.com
                                         </a>
                                     </div>
                                 </div>
@@ -749,7 +734,7 @@
                                         d="M4.98 3.5C4.98 4.88 3.86 6 2.5 6S0 4.88 0 3.5 1.12 1 2.5 1 4.98 2.12 4.98 3.5zM.25 8.25h4.5V24h-4.5V8.25zM9.75 8.25h4.32v2.14h.06c.6-1.13 2.06-2.32 4.24-2.32 4.54 0 5.38 2.99 5.38 6.88V24h-4.5v-7.5c0-1.79-.03-4.09-2.49-4.09-2.49 0-2.87 1.94-2.87 3.97V24h-4.5V8.25z" />
                                 </svg>
                             </a>
-                            <a href="mailto:saadatali@7232gmail.com" aria-label="Email" class="footer-social-link">
+                            <a href="mailto:saadatali7232@gmail.com" aria-label="Email" class="footer-social-link">
                                 <svg viewBox="0 0 24 24" fill="currentColor">
                                     <path
                                         d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z" />

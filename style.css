@@ -1299,11 +1299,11 @@ ul {
   position: absolute;
   top: -2.5rem;
   right: -2.5rem;
-  width: 220px;
-  height: 220px;
+  width: 240px;
+  height: 240px;
   border-radius: 50%;
-  background: color-mix(in srgb, var(--accent-highlight), transparent 75%);
-  filter: blur(10px);
+  background: color-mix(in srgb, var(--default-color), transparent 92%);
+  filter: blur(6px);
   z-index: 0;
   animation: blobMove 8s ease-in-out infinite;
 }
@@ -1325,6 +1325,10 @@ ul {
 
 .hero-role {
   color: var(--accent-highlight);
+  text-decoration: underline;
+  text-decoration-color: var(--accent-highlight);
+  text-underline-offset: 0.4rem;
+  text-decoration-thickness: 2px;
 }
 
 /* Hero Stats */
